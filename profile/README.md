@@ -4,7 +4,7 @@
 
 ---
 
-One-person lab founded by [Nils Livingston](https://www.linkedin.com/in/nils-livingston/) in 2026, operating under an Estonian OÜ structure. We build, publish, and sell digital products at the intersection of:
+One-person lab founded by [Nils Livingston](https://www.linkedin.com/in/nils-livingston/) in 2026, a self-employed professional registered in Spain (*trabajador autónomo*). Decennium is a trading name, not a separate legal entity. We build, publish, and sell digital products at the intersection of:
 
 - **AI-assisted development** — workflows, tooling, multi-agent orchestration
 - **Infrastructure automation** — Kubernetes, Terraform, GitOps
